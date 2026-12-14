@@ -31,3 +31,7 @@ jobs:
       # No arguments: audits the repository root, which is the site root here.
       - name: Audit the site
         run: node scripts/seo-static-guard.cjs
+
+      # Every wide diagram needs a stacked version that reads on a phone.
+      - name: Check diagrams fit a phone
+        run: node scripts/phone-diagram-guard.cjs .

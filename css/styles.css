@@ -2319,3 +2319,20 @@ img {
         display: none;
     }
 }
+
+/* Diagrams come in two versions: the wide drawing, and a stacked one for phones
+   so nothing is cut off or too small to read. scripts/phone-diagram-guard.cjs
+   fails the build if a wide diagram has no phone version. */
+.diagram-phone {
+  display: none;
+}
+@media (max-width: 700px) {
+  .diagram-wide {
+    display: none;
+  }
+  .diagram-phone {
+    display: block;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
