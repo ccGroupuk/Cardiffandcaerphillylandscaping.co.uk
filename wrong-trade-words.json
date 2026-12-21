@@ -1,0 +1,41 @@
+{
+  "words": [
+    "wet room",
+    "en-suite",
+    "tiling to electricals",
+    "boiler",
+    "radiator",
+    "central heating",
+    "combi",
+    "blocked drain",
+    "burst pipe",
+    "leak detection",
+    "toilet",
+    "gas safe",
+    "consumer unit",
+    "rewire",
+    "rewiring",
+    "eicr",
+    "fuse board",
+    "ev charger",
+    "smart thermostat",
+    "wardrobe",
+    "media wall",
+    "architrave",
+    "skirting board",
+    "kitchen fitting",
+    "loft conversion",
+    "pest control"
+  ],
+  "allow": [
+    "404.html",
+    "garden-room-planning-permission-wales.html"
+  ],
+  "allowPhrases": [
+    "boilers, bathrooms and 24hr emergencies",
+    "rewires, eicrs and ev chargers",
+    "fitted wardrobes, media walls and storage",
+    "extensions, loft conversions and renovations",
+    "patios, fencing and garden rooms"
+  ]
+}
