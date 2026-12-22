@@ -2336,3 +2336,28 @@ img {
     margin: 0 auto;
   }
 }
+
+/* The long footer email address would not wrap, which made every page wider
+   than a phone screen and pushed the menu button off the edge. */
+.footer-links li {
+    overflow-wrap: anywhere;
+}
+
+/* Small phones: keep the logo, phone number and menu button on the screen. */
+@media (max-width: 480px) {
+    .header-container .logo {
+        font-size: 1.05rem;
+        gap: 0.4rem;
+    }
+
+    .header-container .cta-group .btn {
+        padding: 0.5rem 0.6rem !important;
+        font-size: 0.9rem;
+    }
+
+    .header-container .cta-group .btn svg {
+        width: 1rem;
+        height: 1rem;
+        margin-right: 0.3rem !important;
+    }
+}
