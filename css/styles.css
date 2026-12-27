@@ -2336,3 +2336,46 @@ img {
     margin: 0 auto;
   }
 }
+
+/* Phones: keep the menu button on screen and let the long footer email wrap,
+   so no page slides sideways. */
+.footer-links li,
+.footer-links li > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 768px) {
+  .header-container .logo {
+    flex: 0 1 auto;
+    min-width: 0;
+    gap: 0.5rem;
+  }
+  .header-container .logo svg {
+    flex: none;
+  }
+  .header-container .cta-group .btn {
+    padding: 0.5rem 0.75rem !important;
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+  .header-container .mobile-toggle {
+    flex: none;
+    padding: 0.5rem 0.25rem;
+  }
+}
+@media (max-width: 400px) {
+  .header-container .logo {
+    font-size: 1.05rem;
+  }
+  .header-container .logo svg {
+    width: 1.4rem;
+    height: 1.4rem;
+  }
+  .header-container .cta-group .btn {
+    padding: 0.5rem 0.6rem !important;
+    font-size: 0.875rem;
+  }
+  .header-container .cta-group .btn svg {
+    display: none;
+  }
+}
