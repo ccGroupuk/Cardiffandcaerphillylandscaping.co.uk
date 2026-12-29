@@ -20,8 +20,7 @@ const BASE_KEYWORDS = [
     "Garden Maintenance",
     "Hedge Trimming",
     "Turfing",
-    "Artificial Grass",
-    "Marshalls Register"
+    "Artificial Grass"
 ];
 
 function getHtmlFiles(dir) {
